@@ -9,3 +9,6 @@
 
 - コントローラの生成  
   `grails> create-controller hoge`
+
+- スキャフォルドの生成  
+  `grails> create-domain-class fuga`
