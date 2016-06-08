@@ -12,3 +12,6 @@
 
 - スキャフォルドを生成するためのドメインを生成  
   `grails> create-domain-class fuga`
+
+- スキャフォルドの生成  
+  `grails> generate-all projectName.fuga`
