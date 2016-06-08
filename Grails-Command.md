@@ -4,5 +4,8 @@
 - アプリケーションの停止  
   `grails> stop-app`
 
-- `grails>` から抜け出すとき  
+- インタラクティブモードから抜け出すとき  
   `grails> exit`
+
+- コントローラの生成  
+  `grails> create-controller hoge`
