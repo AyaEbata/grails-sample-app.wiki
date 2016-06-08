@@ -14,4 +14,4 @@
   `grails> create-domain-class fuga`
 
 - スキャフォルドの生成  
-  `grails> generate-all projectName.fuga`
+  `grails> generate-all packageName.fuga`
