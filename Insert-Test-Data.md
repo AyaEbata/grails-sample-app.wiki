@@ -1,5 +1,7 @@
 初期起動時にテストデータを投入する。
 
+grails-sample-app/grails-app/init/BootStrap.groovy
+
 ```Groovy
 class BootStrap {
     def init = { servletContext ->
