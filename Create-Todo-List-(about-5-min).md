@@ -9,7 +9,7 @@
 3. `Todo.groovy`に１行追記  
   `class Todo`の真下に`String text`を追記
 
-4. スキャフォルド！！  
+4. スキャッフォルド！！  
   `grails> generate-all packageName.Todo`  
   （パッケージ名は適当に自分の環境のものにあわせてね）
 
