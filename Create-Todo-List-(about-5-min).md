@@ -11,7 +11,8 @@
 
 4. スキャッフォルド！！  
   `grails> generate-all packageName.Todo`  
-  （パッケージ名は適当に自分の環境のものにあわせてね）
+  （パッケージ名は適当に自分の環境のものにあわせてね）  
+  （もしかしたらpackageNameなくてもいけるかも…）
 
 5. 起動  
   `grails> run-app`
